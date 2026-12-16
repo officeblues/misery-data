@@ -1,7 +1,7 @@
 {
   "name": "office-blues-misery-data",
   "title": "Office Blues — Misery Data",
-  "description": "Open data on the cost of work: U.S. occupation wages (BLS OEWS) and a city burnout index. Maintained by Office Blues (officeblues.net).",
+  "description": "Open data on the cost of work: U.S. occupation wages (BLS OEWS), a city burnout index and an occupation burnout index (O*NET + BLS). Maintained by Office Blues (officeblues.net).",
   "homepage": "https://officeblues.net",
   "licenses": [
     {
@@ -104,6 +104,62 @@
             "name": "source_url",
             "type": "string",
             "title": "Office Blues page URL"
+          },
+          {
+            "name": "as_of",
+            "type": "date",
+            "title": "Date the score was computed"
+          }
+        ]
+      }
+    },
+    {
+      "name": "occupation_burnout_index",
+      "path": "data/occupation_burnout_index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Occupation burnout index (n=755)",
+      "schema": {
+        "fields": [
+          {
+            "name": "soc",
+            "type": "string",
+            "title": "SOC 2018 code"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "title": "Occupation title"
+          },
+          {
+            "name": "burnout_score",
+            "type": "number",
+            "title": "Burnout pressure score (0–100, higher = more pressure)"
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "title": "Rank (1 = most pressure)"
+          },
+          {
+            "name": "of_occupations",
+            "type": "integer",
+            "title": "Total occupations ranked"
+          },
+          {
+            "name": "median_wage_usd",
+            "type": "integer",
+            "title": "Median annual wage, BLS OEWS May 2025 (USD)"
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "title": "Office Blues page URL"
+          },
+          {
+            "name": "as_of",
+            "type": "date",
+            "title": "Date the O*NET file was pulled"
           }
         ]
       }
